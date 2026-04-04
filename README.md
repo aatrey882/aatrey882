@@ -55,8 +55,8 @@ I rarely do things the easy way when I can build a tool for it. Here is what I'v
 ### 📈 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=aatrey882&show_icons=true&theme=transparent&hide_border=true&title_color=2196F3&icon_color=2196F3" alt="aatrey882's GitHub stats" height="150"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aatrey882&layout=compact&theme=transparent&hide_border=true&title_color=2196F3" height="150" alt="Top Languages"/>
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=aatrey882&show_icons=true&theme=transparent&hide_border=true&title_color=2196F3&icon_color=2196F3" alt="aatrey882's GitHub stats" height="150"/>
+  <img src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=aatrey882&layout=compact&theme=transparent&hide_border=true&title_color=2196F3" height="150" alt="Top Languages"/>
 </div>
 
 <br>
