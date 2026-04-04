@@ -1,24 +1,64 @@
-# 💫 About Me:
-🔭 **I’m currently working on**<br><br>* Exploring **AI-enabled automation and agent-based systems** to improve developer and operational productivity<br>* Building hands-on prototypes with **LLMs, tooling orchestration, and workflow automation**<br>* Applying structured system design thinking across **enterprise platforms and service management ecosystems**<br><br>👯 **I’m looking to collaborate on**<br><br>* Knowledge-driven AI solutions, automation workflows, and developer tooling<br>* Thoughtful engineering projects focused on **scalability, reliability, and clarity**<br>* Learning-oriented initiatives around **enterprise platforms and modern AI systems**<br><br>🤝 **I’m looking for help with**<br><br>* Improving system design choices for AI-powered enterprise applications<br>* Learning best practices for building **robust, maintainable ServiceNow solutions**<br>* Deepening understanding of production-grade **AI and automation architectures**<br><br>🌱 **I’m currently learning**<br><br>* Agentic AI concepts, tool-based LLM orchestration, and retrieval patterns<br>* Evaluating trade-offs between cloud-based and local model deployments<br>* Advanced ServiceNow capabilities, including:<br><br>  * **IRM (Integrated Risk Management)**<br>  * **ITSM (IT Service Management)**<br>  * **HRSD (HR Service Delivery)**<br>  * **Discovery & CMDB**<br>  * **Integrations & Workflow automation**<br>  * **ServiceNow Core Platform architecture**<br><br>💬 **Ask me about**<br><br>* ServiceNow **IRM, ITSM, HRSD**, Discovery, and Core Platform design<br>* Designing scalable workflows and integrations on ServiceNow<br>* Structured problem-solving for enterprise automation and AI use cases<br><br>⚡ **Fun fact**<br><br>* I enjoy breaking down complex enterprise problems into structured, actionable components—and iterating until they’re simple, reliable, and scalable<br>
+<div align="center">
 
+# Hi there! I'm Aashish Atrey 👋
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/aashishatrey) 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=2196F3&center=true&vCenter=true&width=550&lines=ServiceNow+Architect;10%2B+Years+of+Enterprise+Experience;Building+Custom+AI+Agents+in+ServiceNow" alt="Typing SVG" />
+</p>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Electron.js](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=Electron&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Redis](https://img.shields.io/badge/redis-%23DD0031.svg?style=for-the-badge&logo=redis&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Puppeteer](https://img.shields.io/badge/Puppeteer-%2340B5A4.svg?style=for-the-badge&logo=Puppeteer&logoSize=auto&logoColor=black) ![Playwright](https://img.shields.io/badge/-playwright-%232EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Jasmine](https://img.shields.io/badge/-Jasmine-%238A4182?style=for-the-badge&logo=Jasmine&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=aatrey882&theme=dark&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=aatrey882&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=aatrey882&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/aashishatrey)
+[<img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" />](https://orcid.org/0009-0007-5786-3148)
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=vetical&theme=merko)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=aatrey882&limit=5&theme=dark&combine_all_yearly_contributions=true)
+</div>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=aatrey882&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 💫 A little about me
+I'm a **ServiceNow Architect with over 10 years of experience** specializing in scaling enterprise platforms, designing robust architectures, and breaking down complex business problems into elegant, automated solutions. 
+
+Recently, my primary focus has been pioneering the integration of **Custom AI Agents directly within ServiceNow**. I build at the cutting edge of Enterprise Service Management and LLM orchestration, enabling AI to autonomously interact with standard ServiceNow SDKs, retrieve critical context, and execute multi-step workflows. Whether it's architecting a massive CMDB ecosystem or deploying a highly capable, intent-driven AI agent into an ITSM/HRSD environment, I am driven by building thoughtful systems that actually work in production.
+
+---
+
+### 🚀 My Growing Arsenal & Recent Projects
+
+I rarely do things the easy way when I can build a tool for it. Here is what I've been building into my arsenal recently, heavily focused on blending AI capabilities with enterprise scaling:
+
+* **🤖 Custom AI Agent Architectures in ServiceNow**: Designed and deployed bespoke, context-aware AI agents integrated within the ServiceNow ecosystem. These agents leverage tool-based orchestration and scoped SDK capabilities to autonomously triage, query, and resolve complex workflows.
+* **🛠️ ServiceNow Agent Skills Suite**: Engineered and distributed `agentskills.io` compliant AI skills. These modular tools empower intelligent agents to natively and securely interact with ServiceNow instances, executing exact platform operations.
+* **📋 Passport Submission Portal**: Developed SDK-based, component-driven ServiceNow portals combining modern UX trends (glassmorphism/custom themes) with robust AngularJS controllers for seamless enterprise deployment.
+* **🎨 Collaborative Whiteboard Engine**: Built a customized real-time rendering engine implementing CRDTs for synchronization, infinite panning, and live object manipulation—demonstrating advanced, real-time UI/UX state management.
+* **🧠 Shodh Memory System**: Engineered persistent, knowledge-driven environments leveraging local context servers designed specifically for advanced AI memory management.
+
+---
+
+### 🛠️ Tech Stack & Capabilities
+
+#### **Enterprise Architecture & AI Agents**
+![ServiceNow](https://img.shields.io/badge/ServiceNow-81B5A1?style=for-the-badge&logo=servicenow&logoColor=white) 
+*(Specialties: Custom AI Agents, ITSM, HRSD, IRM, Discovery, Custom Apps & SDK)*  
+![LangChain](https://img.shields.io/badge/LangChain-FFFFFF?style=for-the-badge&logo=langchain&logoColor=black)
+
+#### **Core Engineering**
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+
+#### **Web App Development**
+![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
+![AngularJS](https://img.shields.io/badge/AngularJS-E23237?style=for-the-badge&logo=angularjs&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+
+---
+
+### 📈 GitHub Stats
+
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=aatrey882&show_icons=true&theme=transparent&hide_border=true&title_color=2196F3&icon_color=2196F3" alt="aatrey882's GitHub stats" height="150"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aatrey882&layout=compact&theme=transparent&hide_border=true&title_color=2196F3" height="150" alt="Top Languages"/>
+</div>
+
+<br>
+
+> *"I enjoy breaking down complex enterprise problems into structured, actionable components—and iterating until they’re simple, reliable, and scalable."*
